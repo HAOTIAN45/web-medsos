@@ -40,7 +40,7 @@ export default function ExplorePage() {
                     <div className="text-sm text-gray-500">Trending topics and creators</div>
                 </div>
 
-                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4">
                     {sampleCards.map((c) => (
                         <article key={c.id} className="flex flex-col justify-between bg-white rounded-xl overflow-hidden shadow-blue-300 shadow-2xl mb-4">
                             <div>
