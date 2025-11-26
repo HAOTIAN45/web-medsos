@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@theme {
+    --color-primary: #2269d4;
+    --color-secondary: #6EE7B7;
+    --color-neutralLight: #F5F5F5;
+    --color-neutralDark: #2e2e2e;
+};
+
+@layer base {
+    html {
+        @apply scroll-smooth;
+    }
+}
