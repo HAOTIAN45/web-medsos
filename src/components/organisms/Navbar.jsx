@@ -2,6 +2,7 @@ import { useContext, useEffect, useRef, useState } from "react";
 import { AuthContext } from "../../context/AuthContext";
 import { FaSearch, FaUserCircle, FaMoon, FaSignOutAlt, FaUser } from "react-icons/fa";
 import { motion } from "framer-motion";
+import { Link } from "react-router";
 
 export default function Navbar() {
     const { user, logout } = useContext(AuthContext);
@@ -55,7 +56,9 @@ export default function Navbar() {
                                 <FaMoon /> Dark Mode
                             </li>
                             <li className="flex items-center gap-3 px-4 py-3 text-red-600 hover:bg-red-200 cursor-pointer" onClick={logout}>
-                                <FaSignOutAlt /> Logout
+                                <Link to="/" className="flex items-center gap-3">
+                                    <FaSignOutAlt /> Logout
+                                </Link>
                             </li>
                         </ul>
                     </div>

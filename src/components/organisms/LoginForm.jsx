@@ -72,8 +72,17 @@ export default function LoginForm() {
     }
   };
 
+  const handleSubmit2 = async (e) => {
+    e.preventDefault();
+    setLoading(true);
+    setTimeout(() => {
+      setLoading(false);
+    }, 1000);
+    navigate("/dashboard2");
+  }
+
   return (
-    <form onSubmit={handleSubmit} className="flex flex-col gap-4" noValidate>
+    <form onSubmit={handleSubmit2} className="flex flex-col gap-4" noValidate>
       <Input
         id="identifier"
         label="Email atau Username"
